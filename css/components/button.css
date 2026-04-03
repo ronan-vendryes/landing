@@ -1,0 +1,17 @@
+.btn-green {
+  display: inline-block;
+  background: #4caf72;
+  color: #0a1a0d;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px 28px;
+  border-radius: 100px;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.btn-green:hover {
+  background: #5dca84;
+  transform: translateY(-1px);
+}
